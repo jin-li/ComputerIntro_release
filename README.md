@@ -1,5 +1,7 @@
 # 现代计算机软硬件简介
 
+中文 | [English](README_EN.md)
+
 ## 概览
 
 | ![Cover](img/cover.png) | ![Cover](img/motivation.png) |![Cover](img/content1.png) |![Cover](img/content2.png) |
@@ -10,12 +12,19 @@
 
 ## 下载PDF
 
-可以在本仓库的[发布页面(Releases)](https://github.com/jin-li/ComputerIntro_release/releases)下载本书的PDF。
+本书有中文版和英文版（*A Brief Introduction to Modern Computer Hardware and Software*）两个版本，可以在本仓库的[发布页面(Releases)](https://github.com/jin-li/ComputerIntro_release/releases)下载PDF：
+
+| 语言 | 版本 | 未压缩版 | 压缩版 |
+|:----:|:----:|:--------:|:------:|
+| 中文 | [v1.0.1](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.0.1) | [PDF（71 MB）](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.0.1/Computer_Intro_v1.0.1.pdf) | [PDF（7.5 MB）](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.0.1/Computer_Intro_v1.0.1_compressed.pdf) |
+| 英文 | [v1.1.0](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.1.0) | [PDF（70 MB）](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.0/Computer_Intro_v1.1.0_en.pdf) | [PDF（6 MB）](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.0/Computer_Intro_v1.1.0_en_compressed.pdf) |
+
 - 本仓库暂不提供本书的LaTeX源码
 - 本书后续若有修订或更新，亦会同步到本仓库的发布页面
 - 发布页面提供压缩版和未压缩版两种格式
     - 文件名带有`_compressed`的为压缩版，文件体积小，但图片质量差
     - 另一个为未压缩版，文件体积较大，但图片清晰度高
+- 文件名带有`_en`的为英文版
 
 ## 目录
 
