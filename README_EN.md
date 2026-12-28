@@ -19,8 +19,8 @@ The book is available in Chinese and English. Both can be downloaded from the [R
 
 | Language | Version | Full quality | Compressed |
 |:--------:|:-------:|:------------:|:----------:|
-| English | [v1.1.0](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.1.0) | [PDF (70 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.0/Computer_Intro_v1.1.0_en.pdf) | [PDF (6 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.0/Computer_Intro_v1.1.0_en_compressed.pdf) |
-| Chinese | [v1.0.1](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.0.1) | [PDF (71 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.0.1/Computer_Intro_v1.0.1.pdf) | [PDF (7.5 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.0.1/Computer_Intro_v1.0.1_compressed.pdf) |
+| English | [v1.1.1](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.1.1) | [PDF (70 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.1/Computer_Intro_v1.1.1_en.pdf) | [PDF (6 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.1/Computer_Intro_v1.1.1_en_compressed.pdf) |
+| Chinese | [v1.1.1](https://github.com/jin-li/ComputerIntro_release/releases/tag/v1.1.1) | [PDF (71 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.1/Computer_Intro_v1.1.1.pdf) | [PDF (6.7 MB)](https://github.com/jin-li/ComputerIntro_release/releases/download/v1.1.1/Computer_Intro_v1.1.1_compressed.pdf) |
 
 - The LaTeX source of the book is not provided in this repository for now
 - Any later revisions or updates will also be published on the Releases page
